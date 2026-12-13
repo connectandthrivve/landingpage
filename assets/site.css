@@ -230,6 +230,13 @@ details p { padding-bottom: var(--s4); }
 .crumbs { font-size: var(--step--1); color: var(--muted); padding-top: var(--s5); }
 .crumbs a { color: var(--muted); }
 
+/* policy pages */
+.legal { max-width: 70ch; padding-block: var(--s7) var(--s8); }
+.legal h2 { font-size: var(--step-2); margin-top: var(--s7); }
+.legal ul { padding-left: var(--s5); margin: 0 0 var(--s4); display: grid; gap: var(--s2); }
+.legal .updated { color: var(--muted); }
+.legal-nav { margin-top: var(--s7); display: flex; flex-wrap: wrap; gap: var(--s5); }
+
 /* footer */
 .site-foot { background: var(--deep); color: var(--deep-text); padding-block: var(--s8) var(--s6); }
 .site-foot a { color: #fff; }
